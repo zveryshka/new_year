@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url('https://cdn.pixabay.com/photo/2016/11/10/19/01/bauble-1814949_640.png');
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    padding: 20px;
+    
+}
+h1 {
+    display: inline-block;
+    color: red;
+    text-shadow: 0 0 10px #fff, 0 0 20px #fff;
+    border: 2px solid red;
+    padding: 10px 30px;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 0 15px rgb(255, 255, 255);
+}
+
+h1:hover {
+    display: inline-block;
+    color: #fff;
+    text-shadow: 0 0 10px red, 0 0 20px red;
+    border: 2px solid #fff;
+    padding: 10px 30px;
+    border-radius: 10px;
+    background-color: red;
+    box-shadow: 0 0 15px rgb(255, 0, 0);
+}
+
+h1::before {
+    content: "🎄 ";
+}
+
+h1::after {
+    content: " 🎁";
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+
+}
+
+.movie{
+    background-color: #fff; 
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    padding: 20px;
+    min-width: 400px;
+    max-width: 400px;
+    margin: 0 auto;
+    transition: transform 0.3s ease-in-out;
+}
+
+.movie:hover{
+    transform: scale(1.02);
+}
+
+p{
+    margin-top: 15px;
+    font-size: 20px;
+    color: black;
+    text-align: center;
+}
